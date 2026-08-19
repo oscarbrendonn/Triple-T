@@ -1,5 +1,7 @@
 # Triple T
 
+Live turntable viewer: https://oscarbrendonn.github.io/Triple-T/
+
 3D character model, GLB format.
 
 - Source: Tripo generation, 1.94M triangles, 4096x4096 basecolor
