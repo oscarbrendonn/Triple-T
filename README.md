@@ -1,4 +1,4 @@
-# Wooden Humanoid
+# Triple T
 
 3D character model, GLB format.
 
